@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Kami (`kami131-web`)
 
-<!--
-**kami131-web/kami131-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent builder & bug hunter focused on **AI agents**, **automation bots**, and **Solana / crypto tooling**.
 
-Here are some ideas to get you started:
+### What I work on
+- Auditing open-source AI, X, and Telegram bots for reliability, edge cases, and logic bugs
+- Building trading & monitoring automation tools
+- Locally reproducing and verifying real-world agent bugs before they hit production
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Recent public work
+- Full code audit of [`ZK256AI/zk256bot`](https://github.com/ZK256AI/zk256bot/issues/1) — identified and locally reproduced 8 bugs (permanent scheduler lockup, unbounded SQLite queue, bot-to-bot reply loop, and more)
+
+
+
+
+
+
+
+
